@@ -1,0 +1,113 @@
+product_line,product_family,product_series,product,category_code
+Wearable,Juniper Watch,Oriole智能表,Juniper Watch 2,wearable
+Wearable,Juniper Watch,Wren智能表,Juniper Watch 2,wearable
+Wearable,Loop,Talos1智能表,ACME Loop 1 v1,wearable
+Wearable,Sprig Watch,Vireo1智能表,ACME Sprig Watch 1 v2,wearable
+Wearable,Loop,Nerio1智能表,ACME Loop 1 v3,wearable
+Wearable,Sprig Watch,Lark1智能表,ACME Sprig Watch 1 v4,wearable
+Wearable,Loop,Heron1智能表,ACME Loop 2 v1,wearable
+Wearable,Sprig Watch,Strix1智能表,ACME Sprig Watch 2 v2,wearable
+Wearable,Loop,Taiga1智能表,ACME Loop 2 v3,wearable
+Wearable,Sprig Watch,Rigel1智能表,ACME Sprig Watch 2 v4,wearable
+Wearable,Loop,Talos2智能表,ACME Loop 3 v1,wearable
+Wearable,Sprig Watch,Vireo2智能表,ACME Sprig Watch 3 v2,wearable
+Wearable,Loop,Nerio2智能表,ACME Loop 3 v3,wearable
+Wearable,Sprig Watch,Lark2智能表,ACME Sprig Watch 3 v4,wearable
+Wearable,Loop,Heron2智能表,ACME Loop 4 v1,wearable
+Wearable,Sprig Watch,Strix2智能表,ACME Sprig Watch 4 v2,wearable
+Wearable,Loop,Taiga2智能表,ACME Loop 4 v3,wearable
+Wearable,Sprig Watch,Rigel2智能表,ACME Sprig Watch 4 v4,wearable
+Wearable,Loop,Talos3智能表,ACME Loop 5 v1,wearable
+Wearable,Sprig Watch,Vireo3智能表,ACME Sprig Watch 5 v2,wearable
+Wearable,Loop,Nerio3智能表,ACME Loop 5 v3,wearable
+Wearable,Sprig Watch,Lark3智能表,ACME Sprig Watch 5 v4,wearable
+Wearable,Loop,Heron3智能表,ACME Loop 6 v1,wearable
+Wearable,Sprig Watch,Strix3智能表,ACME Sprig Watch 6 v2,wearable
+Wearable,Loop,Taiga3智能表,ACME Loop 6 v3,wearable
+Wearable,Sprig Watch,Rigel3智能表,ACME Sprig Watch 6 v4,wearable
+Wearable,Loop,Talos4智能表,ACME Loop 7 v1,wearable
+Wearable,Sprig Watch,Vireo4智能表,ACME Sprig Watch 7 v2,wearable
+Wearable,Loop,Nerio4智能表,ACME Loop 7 v3,wearable
+Wearable,Sprig Watch,Lark4智能表,ACME Sprig Watch 7 v4,wearable
+Wearable,Loop,Heron4智能表,ACME Loop 8 v1,wearable
+Wearable,Sprig Watch,Strix4智能表,ACME Sprig Watch 8 v2,wearable
+Wearable,Loop,Taiga4智能表,ACME Loop 8 v3,wearable
+Wearable,Sprig Watch,Rigel4智能表,ACME Sprig Watch 8 v4,wearable
+Phone,Laurel,LaurelP1,ACME Laurel 1,phone
+Phone,Olive,OliveP2,ACME Olive 1,phone
+Phone,Laurel,LaurelP3,ACME Laurel 2,phone
+Phone,Olive,OliveP4,ACME Olive 2,phone
+Phone,Laurel,LaurelP5,ACME Laurel 3,phone
+Phone,Olive,OliveP6,ACME Olive 3,phone
+Phone,Laurel,LaurelP7,ACME Laurel 4,phone
+Phone,Olive,OliveP8,ACME Olive 4,phone
+Phone,Laurel,LaurelP9,ACME Laurel 5,phone
+Phone,Olive,OliveP10,ACME Olive 5,phone
+Phone,Laurel,LaurelP11,ACME Laurel 6,phone
+Phone,Olive,OliveP12,ACME Olive 6,phone
+Phone,Laurel,LaurelP13,ACME Laurel 7,phone
+Phone,Olive,OliveP14,ACME Olive 7,phone
+Phone,Laurel,LaurelP15,ACME Laurel 8,phone
+Phone,Olive,OliveP16,ACME Olive 8,phone
+Phone,Laurel,LaurelP17,ACME Laurel 9,phone
+Phone,Olive,OliveP18,ACME Olive 9,phone
+Phone,Laurel,LaurelP19,ACME Laurel 10,phone
+Phone,Olive,OliveP20,ACME Olive 10,phone
+Phone,Laurel,LaurelP21,ACME Laurel 11,phone
+Phone,Olive,OliveP22,ACME Olive 11,phone
+Audio,Hazel,MantaA1,ACME Hazel 1,audio
+Audio,Willow Buds,CoralA2,ACME Willow Buds 1,audio
+Audio,Willow Buds,TangoA3,ACME Willow Buds 2,audio
+Audio,Hazel,MikaA4,ACME Hazel 2,audio
+Audio,Willow Buds,MantaA5,ACME Willow Buds 3,audio
+Audio,Willow Buds,CoralA6,ACME Willow Buds 4,audio
+Audio,Hazel,TangoA7,ACME Hazel 3,audio
+Audio,Willow Buds,MikaA8,ACME Willow Buds 5,audio
+Audio,Willow Buds,MantaA9,ACME Willow Buds 6,audio
+Audio,Hazel,CoralA10,ACME Hazel 4,audio
+Audio,Willow Buds,TangoA11,ACME Willow Buds 7,audio
+Audio,Willow Buds,MikaA12,ACME Willow Buds 8,audio
+Audio,Hazel,MantaA13,ACME Hazel 5,audio
+Audio,Willow Buds,CoralA14,ACME Willow Buds 9,audio
+Audio,Willow Buds,TangoA15,ACME Willow Buds 10,audio
+Audio,Hazel,MikaA16,ACME Hazel 6,audio
+Audio,Willow Buds,MantaA17,ACME Willow Buds 11,audio
+Audio,Willow Buds,CoralA18,ACME Willow Buds 12,audio
+Audio,Hazel,TangoA19,ACME Hazel 7,audio
+Audio,Willow Buds,MikaA20,ACME Willow Buds 13,audio
+Audio,Willow Buds,MantaA21,ACME Willow Buds 14,audio
+Audio,Hazel,CoralA22,ACME Hazel 8,audio
+Audio,Willow Buds,TangoA23,ACME Willow Buds 15,audio
+Audio,Willow Buds,MikaA24,ACME Willow Buds 16,audio
+Audio,Hazel,MantaA25,ACME Hazel 9,audio
+Audio,Willow Buds,CoralA26,ACME Willow Buds 17,audio
+Tablet,Cedar Tab,Vantor6T1,ACME Cedar 1 2024 R1,tablet
+Tablet,Cedar Tab,TovikT2,ACME Cedar 2 2024 R2,tablet
+Tablet,Cedar Tab,EverestT3,ACME Cedar 3 2024 R3,tablet
+Tablet,Cedar Tab,QuantaT4,ACME Cedar 4 2024 R4,tablet
+Tablet,Cedar Tab,Vantor6T5,ACME Cedar 5 2024 R5,tablet
+Tablet,Cedar Tab,TovikT6,ACME Cedar 1 2024 R6,tablet
+Tablet,Cedar Tab,EverestT7,ACME Cedar 2 2024 R7,tablet
+Tablet,Cedar Tab,QuantaT8,ACME Cedar 3 2024 R8,tablet
+Tablet,Cedar Tab,Vantor6T9,ACME Cedar 4 2024 R9,tablet
+Tablet,Cedar Tab,TovikT10,ACME Cedar 5 2024 R10,tablet
+Tablet,Cedar Tab,EverestT11,ACME Cedar 1 2024 R11,tablet
+Tablet,Cedar Tab,QuantaT12,ACME Cedar 2 2024 R12,tablet
+Tablet,Cedar Tab,Vantor6T13,ACME Cedar 3 2024 R13,tablet
+Tablet,Cedar Tab,TovikT14,ACME Cedar 4 2024 R14,tablet
+Tablet,Cedar Tab,EverestT15,ACME Cedar 5 2024 R15,tablet
+Tablet,Cedar Tab,QuantaT16,ACME Cedar 1 2024 R16,tablet
+Tablet,Cedar Tab,Vantor6T17,ACME Cedar 2 2024 R17,tablet
+Tablet,Cedar Tab,TovikT18,ACME Cedar 3 2024 R18,tablet
+PC,Atlas,AlphaPC1,Atlas 1 2024 R1 Intel,pc
+PC,Atlas,BetaQC2,Atlas 2 2024 R2 Intel,pc
+PC,Atlas,GammaRC3,Atlas 3 2024 R3 Intel,pc
+PC,Atlas,AlphaPC4,Atlas 4 2024 R4 Intel,pc
+PC,Atlas,BetaQC5,Atlas 1 2024 R5 Intel,pc
+PC,Atlas,GammaRC6,Atlas 2 2024 R6 Intel,pc
+PC,Atlas,AlphaPC7,Atlas 3 2024 R7 Intel,pc
+PC,Atlas,BetaQC8,Atlas 4 2024 R8 Intel,pc
+PC,Atlas,GammaRC9,Atlas 1 2024 R9 Intel,pc
+PC,Atlas,AlphaPC10,Atlas 2 2024 R10 Intel,pc
+PC,Atlas,BetaQC11,Atlas 3 2024 R11 Intel,pc
+PC,Atlas,GammaRC12,Atlas 4 2024 R12 Intel,pc
